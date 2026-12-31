@@ -1,3 +1,0 @@
-#!/usr/bin/perl -w
-
-#system("condor_rm 5128178");
